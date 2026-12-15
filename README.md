@@ -31,7 +31,7 @@ please refer: https://github.com/Yelp/detect-secrets?tab=readme-ov-file#adding-s
 
 ```yaml
 steps:
-  - uses: actions/checkout@v4
+  - uses: actions/checkout@v7
   - name: Run DetectSecrets
     uses: sensyn-robotics/github-action-detect-secrets@v1
 ```
