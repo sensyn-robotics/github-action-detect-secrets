@@ -8,6 +8,6 @@ updates:
       timezone: "Asia/Tokyo"
     groups:
       all-actions:
-        patterns: ["*"] # 複数のactionに新バージョンが湧いてきた場合、1つのPRで全部更新してくれる
+        patterns: ["*"]
     cooldown:
       default-days: 7
